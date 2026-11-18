@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cross-chain-intent"
+version = "1.0.0"
+description = "Algorithmic architecture for intent-based cross-chain order routing, batch auction clearing prices, filler inventory risk, and MEV extraction mitigation across decentralized solver networks"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+authors = [
+    { name = "Lakshitha Dananjaya", email = "dananjayarox01@gmail.com" }
+]
+keywords = [
+    "cross-chain",
+    "intent-based-architecture",
+    "mev-protection",
+    "uniswapx",
+    "cow-swap",
+    "across-protocol",
+    "batch-auctions",
+    "delta-neutral-hedging",
+    "crypto-trading",
+    "solver-network"
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Financial :: Investment",
+    "Topic :: Software Development :: Libraries :: Python Modules"
+]
+
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-cov>=4.0.0"
+]
+
+[project.scripts]
+cross-chain-intent = "cross_chain_intent.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/devsoniclk/cross-chain-intent"
+Repository = "https://github.com/devsoniclk/cross-chain-intent"
+Issues = "https://github.com/devsoniclk/cross-chain-intent/issues"
